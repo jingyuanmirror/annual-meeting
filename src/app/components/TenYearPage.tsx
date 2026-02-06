@@ -41,36 +41,14 @@ export default function TenYearPage({ onNext, onPrev, onHome }: TenYearPageProps
           <p className="text-white/70 text-base mt-2">感恩相伴 · 致敬十年</p>
         </motion.div>
 
-        {/* Ten Year Members */}
-        <div className="flex-1 flex items-center justify-center">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl w-full">
-            {tenYearMembers.map((person, index) => (
-              <motion.div
-                key={person.name}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: index * 0.15, duration: 0.5 }}
-                className="bg-white/10 backdrop-blur-md rounded-xl p-6 border border-white/20 flex flex-col items-center"
-              >
-                <div className="w-32 h-32 rounded-full overflow-hidden mb-4 border-3 border-white/30">
-                  <img src={person.avatar} alt={person.name} className="w-full h-full object-cover" />
-                </div>
-                <h3 className="text-xl font-medium text-white mb-2">{person.name}</h3>
-                <div className="text-white/70 text-sm mb-2">{person.years}</div>
-                <div className="text-3xl font-bold text-white/90">10</div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-
-        {/* Quote */}
+        {/* Centered Quote Only */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ delay: 0.6 }}
-          className="text-center mb-8"
+          transition={{ delay: 0.4 }}
+          className="flex-1 flex items-start justify-center pt-20 md:pt-24"
         >
-          <p className="text-white/80 text-lg italic">
+          <p className="text-white/80 text-3xl md:text-4xl italic max-w-4xl text-center leading-relaxed">
             "十年风雨同舟，十年携手并肩，感恩有你，未来可期"
           </p>
         </motion.div>
