@@ -3,6 +3,7 @@ import { ChevronLeft, ChevronRight, Home } from 'lucide-react';
 import firstAvatar from '../../assets/first-avatar.png';
 import chimo from '../../assets/chimo.jpg';
 import pianhong from '../../assets/pianhong.jpg';
+import xiaoyang from '../../assets/xiaoyang.jpeg';
 
 interface PromotionPageProps {
   onNext: () => void;
@@ -13,7 +14,7 @@ interface PromotionPageProps {
 const promotions = [
   { name: '赤墨', avatar: pianhong, position: 'P14 → P15' },
   { name: '翩鸿', avatar: chimo, position: 'P14 → P15' },
-  { name: '宵杨', avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400', position: 'P11 → P12' }
+  { name: '宵杨', avatar: xiaoyang, position: 'P11 → P12' }
 ];
 
 export default function PromotionPage({ onNext, onPrev, onHome }: PromotionPageProps) {
