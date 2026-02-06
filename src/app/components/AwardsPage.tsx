@@ -35,7 +35,7 @@ const awards = [
     description: '以细微的创意点亮未来，以创新驱动发展',
     winners: [
       { name: '宵杨', avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400' },
-      { name: '宵杨', avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400' }
+      { name: '坑坑', avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400' }
     ]
   },
   {
@@ -43,8 +43,8 @@ const awards = [
     subtitle: 'RISING STAR',
     description: '勇于担当、勇于前进；积极学习，未来可期',
     winners: [
-      { name: '孙磊', avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400' },
-      { name: '周欣', avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400' }
+      { name: '白忧', avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400' },
+      { name: '莳芑', avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400' }
     ]
   }
 ];
