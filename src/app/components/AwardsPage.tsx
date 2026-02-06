@@ -24,7 +24,7 @@ const awards = [
     subtitle: 'COLLABORATION PIONEER',
     description: '跨界协同，高效推动项目落地',
     winners: [
-      { name: '翩鸿', avatar: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=400' },
+      { name: '翩鸿', avatar: pianhong },
       { name: '赤墨', avatar: chimo }
     ]
   },
