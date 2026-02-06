@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { ChevronLeft, ChevronRight, Home } from 'lucide-react';
+import chimo from '../../assets/chimo.jpg';
 
 interface AwardsPageProps {
   onNext: () => void;
@@ -24,7 +25,7 @@ const awards = [
     description: '跨界协同，高效推动项目落地',
     winners: [
       { name: '翩鸿', avatar: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=400' },
-      { name: '赤墨', avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400' }
+      { name: '赤墨', avatar: chimo }
     ]
   },
   {
