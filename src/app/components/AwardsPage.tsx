@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion } from 'motion/react';
 import { ChevronLeft, ChevronRight, Home } from 'lucide-react';
 
 interface AwardsPageProps {
@@ -49,6 +49,13 @@ const awards = [
 
 export default function AwardsPage({ onNext, onPrev, onHome }: AwardsPageProps) {
   const [currentAward, setCurrentAward] = useState(0);
+  const [flipped, setFlipped] = useState<Record<number, boolean>>(() =>
+    Object.fromEntries(awards.map((_, i) => [i, false]))
+  );
+
+  const toggleFlip = (index: number) => {
+    setFlipped((prev) => ({ ...prev, [index]: !prev[index] }));
+  };
 
   const nextAward = () => {
     setCurrentAward((prev) => (prev + 1) % awards.length);
@@ -140,7 +147,41 @@ export default function AwardsPage({ onNext, onPrev, onHome }: AwardsPageProps) 
             {awards.map((award, index) => {
               const style = getCardStyle(index);
               const isActive = index === currentAward;
-              
+              const isFlipped = !!flipped[index];
+
+              const flipContainerStyle: React.CSSProperties = {
+                perspective: '1000px',
+                width: '100%',
+                height: '100%'
+              };
+
+              const flipInnerStyle: React.CSSProperties = {
+                position: 'relative',
+                width: '100%',
+                height: '100%',
+                transformStyle: 'preserve-3d',
+                transition: 'transform 0.6s ease',
+                transform: isFlipped ? 'rotateY(180deg)' : 'rotateY(0deg)'
+              };
+
+              const sideStyle: React.CSSProperties = {
+                position: 'absolute',
+                inset: 0,
+                width: '100%',
+                height: '100%',
+                WebkitBackfaceVisibility: 'hidden',
+                backfaceVisibility: 'hidden',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                justifyContent: 'center'
+              };
+
+              const backSideStyle: React.CSSProperties = {
+                ...sideStyle,
+                transform: 'rotateY(180deg)'
+              };
+
               return (
                 <motion.div
                   key={index}
@@ -159,16 +200,44 @@ export default function AwardsPage({ onNext, onPrev, onHome }: AwardsPageProps) 
                       <p className="text-white/80 text-base">{award.description}</p>
                     </div>
 
-                    {/* Winners */}
-                    <div className={`flex justify-center gap-12 ${!isActive ? 'blur-md' : ''}`}>
-                      {award.winners.map((winner) => (
-                        <div key={winner.name} className="flex flex-col items-center">
-                          <div className="w-28 h-28 rounded-full overflow-hidden mb-3 border-4 border-white/30 shadow-xl">
-                            <img src={winner.avatar} alt={winner.name} className="w-full h-full object-cover" />
-                          </div>
-                          <p className="text-white text-lg font-medium">{winner.name}</p>
+                    {/* Flippable Winners Area */}
+                    <div style={flipContainerStyle} className="flex items-center justify-center">
+                      <div style={flipInnerStyle}>
+                        {/* Front (背面) - 隐藏头像和名字，显示翻转按钮 */}
+                        <div style={sideStyle} className="px-8">
+                          <button
+                            onClick={() => toggleFlip(index)}
+                            disabled={!isActive}
+                            className="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-6 py-3 rounded-lg transition-all border border-white/20"
+                          >
+                            翻转查看
+                          </button>
                         </div>
-                      ))}
+
+                        {/* Back (正面) - 显示头像和名字 */}
+                        <div style={backSideStyle} className={`px-4 ${!isActive ? 'opacity-50' : 'opacity-100'}`}>
+                          <div className={`flex justify-center gap-12 ${!isActive ? 'blur-md' : ''}`}>
+                            {award.winners.map((winner) => (
+                              <div key={winner.name} className="flex flex-col items-center">
+                                <div className="w-28 h-28 rounded-full overflow-hidden mb-3 border-4 border-white/30 shadow-xl">
+                                  <img src={winner.avatar} alt={winner.name} className="w-full h-full object-cover" />
+                                </div>
+                                <p className="text-white text-lg font-medium">{winner.name}</p>
+                              </div>
+                            ))}
+                          </div>
+                          {/* 翻回去按钮 */}
+                          <div className="mt-6 flex justify-center">
+                            <button
+                              onClick={() => toggleFlip(index)}
+                              disabled={!isActive}
+                              className="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-6 py-2 rounded-lg transition-all border border-white/20"
+                            >
+                              收起
+                            </button>
+                          </div>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </motion.div>
