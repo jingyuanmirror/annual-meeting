@@ -12,10 +12,10 @@ const awards = [
   {
     name: '聚力领航奖',
     subtitle: 'LEADERSHIP EXCELLENCE',
-    description: '凝聚团队力量，引领创新方向',
+    description: '善于分享，促进共同学习',
     winners: [
-      { name: '张伟', avatar: 'https://images.unsplash.com/photo-1629507208649-70919ca33793?w=400' },
-      { name: '李娜', avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400' }
+      { name: '曦征', avatar: 'https://images.unsplash.com/photo-1629507208649-70919ca33793?w=400' },
+      { name: '瑞图', avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400' }
     ]
   },
   {
@@ -23,23 +23,23 @@ const awards = [
     subtitle: 'COLLABORATION PIONEER',
     description: '跨界协同，高效推动项目落地',
     winners: [
-      { name: '王强', avatar: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=400' },
-      { name: '刘芳', avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400' }
+      { name: '翩鸿', avatar: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=400' },
+      { name: '赤墨', avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400' }
     ]
   },
   {
     name: '微光创新奖',
     subtitle: 'INNOVATION SPARK',
-    description: '以创意点亮未来，以创新驱动发展',
+    description: '以细微的创意点亮未来，以创新驱动发展',
     winners: [
-      { name: '陈杰', avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400' },
-      { name: '赵敏', avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400' }
+      { name: '宵杨', avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400' },
+      { name: '宵杨', avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400' }
     ]
   },
   {
     name: '破土新竹奖',
     subtitle: 'RISING STAR',
-    description: '新生力量，未来可期',
+    description: '勇于担当、勇于前进；积极学习，未来可期',
     winners: [
       { name: '孙磊', avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400' },
       { name: '周欣', avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400' }
