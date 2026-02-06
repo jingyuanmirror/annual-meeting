@@ -1,6 +1,8 @@
 import { motion } from 'motion/react';
 import { ChevronLeft, ChevronRight, Home } from 'lucide-react';
 import firstAvatar from '../../assets/first-avatar.png';
+import chimo from '../../assets/chimo.jpg';
+import pianhong from '../../assets/pianhong.jpg';
 
 interface PromotionPageProps {
   onNext: () => void;
@@ -9,8 +11,8 @@ interface PromotionPageProps {
 }
 
 const promotions = [
-  { name: '赤墨', avatar: firstAvatar, position: 'P14 → P15' },
-  { name: '翩鸿', avatar: firstAvatar, position: 'P14 → P15' },
+  { name: '赤墨', avatar: pianhong, position: 'P14 → P15' },
+  { name: '翩鸿', avatar: chimo, position: 'P14 → P15' },
   { name: '宵杨', avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400', position: 'P11 → P12' }
 ];
 
