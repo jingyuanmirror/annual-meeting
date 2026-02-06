@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion } from 'motion/react';
 import { ChevronLeft, ChevronRight, Home } from 'lucide-react';
 import chimo from '../../assets/chimo.jpg';
+import pianhong from '../../assets/pianhong.jpg';
 
 interface AwardsPageProps {
   onNext: () => void;
