@@ -29,7 +29,7 @@ export default function HomePage({ onNext }: HomePageProps) {
         >
           {/* Main Title */}
           <h1 className="text-7xl md:text-8xl font-light text-white mb-6 tracking-tight">
-            25年产品中心月会
+            26年产品中心月会
           </h1>
 
           {/* Subtitle */}

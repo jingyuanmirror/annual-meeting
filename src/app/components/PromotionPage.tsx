@@ -12,8 +12,8 @@ interface PromotionPageProps {
 }
 
 const promotions = [
-  { name: '赤墨', avatar: pianhong, position: 'P14 → P15' },
-  { name: '翩鸿', avatar: chimo, position: 'P14 → P15' },
+  { name: '翩鸿', avatar: pianhong, position: 'P14 → P15' },
+  { name: '赤墨', avatar: chimo, position: 'P14 → P15' },
   { name: '宵杨', avatar: xiaoyang, position: 'P11 → P12' }
 ];
 

@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import { ChevronLeft, Home } from 'lucide-react';
+import team from '../../assets/team.png';
 
 interface EndingPageProps {
   onPrev: () => void;
@@ -10,13 +11,17 @@ export default function EndingPage({ onPrev, onHome }: EndingPageProps) {
   return (
     <div className="h-screen w-full relative overflow-hidden">
       {/* Background */}
-      <div className="absolute inset-0">
-        <img
-          src="https://images.unsplash.com/photo-1769576501201-8d775cc04815?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwY2VsZWJyYXRpb24lMjBwYXJ0eSUyMGNvbmZldHRpfGVufDF8fHx8MTc3MDM4MDI2Nnww&ixlib=rb-4.1.0&q=80&w=1080"
-          alt="Background"
-          className="w-full h-full object-cover"
+      <div
+        className="absolute inset-0 bg-center bg-cover"
+        style={{ backgroundImage: `url(${team})` }}
+      >
+        <div
+          className="absolute inset-0 pointer-events-none"
+          style={{
+            background:
+              'radial-gradient(circle at 50% 45%, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.5) 20%, rgba(0,0,0,0.28) 40%, rgba(0,0,0,0.12) 65%, rgba(0,0,0,0) 100%)',
+          }}
         />
-        <div className="absolute inset-0 bg-black/40"></div>
       </div>
 
       {/* Content */}

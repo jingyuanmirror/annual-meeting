@@ -3,6 +3,12 @@ import { motion } from 'motion/react';
 import { ChevronLeft, ChevronRight, Home } from 'lucide-react';
 import chimo from '../../assets/chimo.jpg';
 import pianhong from '../../assets/pianhong.jpg';
+import xizheng from '../../assets/xizheng.jpg';
+import ruitu from '../../assets/ruitu.jpg';
+import xiaoyang from '../../assets/xiaoyang.jpeg';
+import kengkeng from '../../assets/kengkeng.jpg';
+import baiyou from '../../assets/baiyou.jpg';
+import shiqi from '../../assets/shiqi.jpg';
 
 interface AwardsPageProps {
   onNext: () => void;
@@ -16,8 +22,8 @@ const awards = [
     subtitle: 'LEADERSHIP EXCELLENCE',
     description: '善于分享，促进共同学习',
     winners: [
-      { name: '曦征', avatar: 'https://images.unsplash.com/photo-1629507208649-70919ca33793?w=400' },
-      { name: '瑞图', avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400' }
+      { name: '曦征', avatar: xizheng },
+      { name: '瑞图', avatar: ruitu }
     ]
   },
   {
@@ -34,8 +40,8 @@ const awards = [
     subtitle: 'INNOVATION SPARK',
     description: '以细微的创意点亮未来，以创新驱动发展',
     winners: [
-      { name: '宵杨', avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400' },
-      { name: '坑坑', avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400' }
+      { name: '宵杨', avatar: xiaoyang },
+      { name: '坑坑', avatar: kengkeng }
     ]
   },
   {
@@ -43,8 +49,8 @@ const awards = [
     subtitle: 'RISING STAR',
     description: '勇于担当、勇于前进；积极学习，未来可期',
     winners: [
-      { name: '白忧', avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400' },
-      { name: '莳芑', avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400' }
+      { name: '白忧', avatar: baiyou },
+      { name: '莳芑', avatar: shiqi }
     ]
   }
 ];
