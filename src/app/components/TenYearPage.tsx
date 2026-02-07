@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import { ChevronLeft, ChevronRight, Home } from 'lucide-react';
+import tenyear from '../../assets/tenyear.png';
 
 interface TenYearPageProps {
   onNext: () => void;
@@ -20,7 +21,7 @@ export default function TenYearPage({ onNext, onPrev, onHome }: TenYearPageProps
       {/* Background */}
       <div className="absolute inset-0">
         <img
-          src="https://images.unsplash.com/photo-1729798997904-d50ef609ac00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhbm5pdmVyc2FyeSUyMG1pbGVzdG9uZSUyMGJhY2tncm91bmR8ZW58MXx8fHwxNzcwMzc5NjY3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+          src={tenyear}
           alt="Background"
           className="w-full h-full object-cover"
         />
